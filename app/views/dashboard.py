@@ -32,7 +32,7 @@ def _last_12_months() -> list[tuple[str, str]]:
 def index():
     now = today()
     today_iso = now.strftime(DATE_FMT)
-    in_7_days = (now + timedelta(days=7)).strftime(DATE_FMT)
+    in_3_days = (now + timedelta(days=3)).strftime(DATE_FMT)
     day_start = f"{today_iso} 00:00:00"
     day_end = f"{today_iso} 23:59:59"
 
@@ -102,7 +102,7 @@ def index():
         (today_iso, today_iso, today_iso),
     )
 
-    # --- Inscripciones que vencen en los próximos 7 días ------------------
+    # --- Inscripciones que vencen en los próximos 3 días ------------------
     expiring_clients = query_all(
         """SELECT c.id, c.first_name, c.last_name, c.document_id, c.phone, c.photo,
                   m.end_date,
@@ -113,7 +113,7 @@ def index():
                            WHERE client_id = c.id ORDER BY end_date DESC, id DESC LIMIT 1)
             WHERE m.end_date > ? AND m.end_date <= ? AND m.paused_at IS NULL
             ORDER BY m.end_date ASC""",
-        (today_iso, today_iso, in_7_days),
+        (today_iso, today_iso, in_3_days),
     )
 
     # --- Indicadores adicionales ------------------------------------------
