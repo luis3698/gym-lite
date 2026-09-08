@@ -24,3 +24,8 @@ installer/assets/
 # Firebase es un secreto real y nunca debe comitearse ni empaquetarse.
 vendor_tools/serviceAccountKey.json
 vendor_tools/.venv/
+
+# Bitácoras internas de trabajo: notas de sesión, no documentación del proyecto.
+contexto.md
+contexto-reconocimiento-facial.md
+contexto-copias-y-auditoria.md
