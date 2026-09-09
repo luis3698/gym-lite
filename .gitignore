@@ -3,7 +3,7 @@ __pycache__/
 .venv/
 venv/
 env/
-.claude/
+
 
 # Base de datos, fotos subidas y clave de sesión: se generan al ejecutar la app.
 instance/
@@ -25,7 +25,3 @@ installer/assets/
 vendor_tools/serviceAccountKey.json
 vendor_tools/.venv/
 
-# Bitácoras internas de trabajo: notas de sesión, no documentación del proyecto.
-contexto.md
-contexto-reconocimiento-facial.md
-contexto-copias-y-auditoria.md
