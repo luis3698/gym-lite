@@ -1,0 +1,44 @@
+Copyright (c) 2026 Luis Gerardo Mancilla. Todos los derechos reservados.
+
+Este repositorio se publica con fines de exhibición del código fuente (portafolio
+y referencia técnica). Salvo autorización previa y por escrito del autor, no se
+concede ningún permiso para usar, copiar, modificar, fusionar, publicar,
+distribuir, sublicenciar y/o vender copias de este software, ni de partes de él,
+ni para permitir a terceros a quienes se les facilite el código hacer ninguna de
+esas cosas.
+
+GymManager Lite es software comercial: el uso del programa compilado
+(`GymManagerLite-Setup.exe`) está sujeto a una licencia paga independiente y
+gestionada por separado (ver la sección "Licenciamiento" en el README de este
+repositorio). Esta nota de derechos de autor rige el código fuente publicado
+aquí, no reemplaza ni modifica los términos de esa licencia comercial.
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O
+IMPLÍCITA, INCLUYENDO PERO SIN LIMITARSE A LAS GARANTÍAS DE COMERCIALIZACIÓN,
+IDONEIDAD PARA UN PROPÓSITO PARTICULAR Y NO INFRACCIÓN. EN NINGÚN CASO EL AUTOR
+SERÁ RESPONSABLE DE NINGUNA RECLAMACIÓN, DAÑO U OTRA RESPONSABILIDAD, YA SEA EN
+UNA ACCIÓN DE CONTRATO, AGRAVIO O CUALQUIER OTRO MOTIVO, QUE SURJA DE, FUERA DE
+O EN CONEXIÓN CON EL SOFTWARE O SU USO.
+
+---
+
+Copyright (c) 2026 Luis Gerardo Mancilla. All rights reserved.
+
+This repository is published for source-code showcase purposes (portfolio and
+technical reference). Except with prior written permission from the author, no
+permission is granted to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of this software, in whole or in part, nor to
+permit persons to whom the code is made available to do so.
+
+GymManager Lite is commercial software: use of the compiled program
+(`GymManagerLite-Setup.exe`) is governed by a separate paid license (see the
+"Licenciamiento" section of this repository's README). This copyright notice
+governs the source code published here and does not replace or modify the
+terms of that commercial license.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
