@@ -118,7 +118,7 @@ pueden registrar mensualidades.
 
 | Módulo | Qué hace |
 |---|---|
-| Inicio | Indicadores, **perfiles de los clientes con inscripción vencida**, los que vencen en 7 días, gráficas de 12 meses, desglose de ingresos del mes, productos más vendidos y stock bajo. |
+| Inicio | Indicadores, **perfiles de los clientes con inscripción vencida**, los que vencen en 3 días, gráficas de 12 meses, desglose de ingresos del mes, productos más vendidos y stock bajo. |
 | Registro de usuarios | Alta, búsqueda, filtros, edición y baja de clientes, con **foto tomada desde la cámara**. |
 | Inscripción de gym | Tablero con **filtro por estado** (todos / vigentes / pausadas / vencidas / sin inscripción), alta de mensualidades con servicios complementarios, pausar/reanudar y recibo imprimible. |
 | Venta de productos | Catálogo, carrito, liquidación con autocompletado del comprador, control de stock, recibo imprimible e historial. |
