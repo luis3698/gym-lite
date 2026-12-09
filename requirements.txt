@@ -1,6 +1,6 @@
 # GymManager Lite.
 # El resto (SQLite, hash de contraseñas, CSV, plantillas Jinja2, HMAC) viene con Python.
-Flask>=3.0,<4.0
+Flask>=3.1.3,<4.0
 # Licenciamiento (app/firebase_client.py): llamadas REST a Firebase.
 requests>=2.31,<3.0
 # Licenciamiento (app/licensing.py): cifra la clave local con DPAPI de Windows
